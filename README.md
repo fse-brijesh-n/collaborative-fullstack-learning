@@ -17,6 +17,12 @@ Testing → Architecture → Docker → Kubernetes → CI/CD → Cloud →
 Observability → Performance Engineering → AppSec → AI Integration
 ```
 ---
+### 🔗 Start Learning
+
+👉 **[Explore this repository's solutions on Getpath](https://learning.tecresearch.me/)**
+
+Learn. Practice. Build. Become a better engineer.
+---
 
 ## 📋 Program Overview
 
